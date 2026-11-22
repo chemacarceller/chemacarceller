@@ -105,11 +105,11 @@
 
 
 <br /><b>AI WEB APPLICATIONS</b>
-*   :x:    ~~[AI-WEB Speech-AI Voice Chat Application](#)~~ (not yet available)
-*   :x:    ~~[AI-WEB Translator-AI Voice Translator Application](#)~~ (not yet available)
-*   :x:    ~~[AI-WEB Character-Animation-AI Character Animation Application](#)~~ (not yet available)
-*   [AI-WEB Audio Analyzer-AI Transcription Application](https://github.com/chemacarceller/AIWEB-Audio-Analyzer-AI-Transcription-Application)
-*   :x:    ~~[AI-WEB My Rubric-AI Generator Application](#)~~ (not yet available)
+*   :x:    ~~[AI-WEB Speech AI Voice Chat Application](#)~~ (not yet available)
+*   :x:    ~~[AI-WEB Translator AI Voice Translator Application](#)~~ (not yet available)
+*   :x:    ~~[AI-WEB Character Animation AI Application](#)~~ (not yet available)
+*   [AI-WEB Audio Analyzer AI Transcription Application](https://github.com/chemacarceller/AIWEB-Audio-Analyzer-AI-Transcription-Application)
+*   :x:    ~~[AI-WEB My Rubric AI Generator Application](#)~~ (not yet available)
 *   :x:    ~~[AI-WEB System Prompt Editor Application](#)~~ (not yet available)
 *   :x:    ~~[AI-WEB System Prompt Testing AI Application](#)~~ (not yet available)
 *   :x:    ~~[AI-WEB Colored Light Bulb AI Application](#)~~ (not yet available)
