@@ -108,8 +108,11 @@
 *   :x:    ~~[Speech-AI Voice Chat Application](#)~~ (not yet available)
 *   :x:    ~~[Translator-AI Voice Translator Application](#)~~ (not yet available)
 *   :x:    ~~[Character-Animation-AI Character Animation Application](#)~~ (not yet available)
-*   :x:    ~~[Audio Analyzer-AI Transcription Application](#)~~ (not yet available)
+*   [Audio Analyzer-AI Transcription Application]((https://github.com/chemacarceller/WEB-Audio-Analyzer-AI-Transcription-Application))
 *   :x:    ~~[My Rubric-AI Generator Application](#)~~ (not yet available)
+*   :x:    ~~[System Prompt Editor Application](#)~~ (not yet available)
+*   :x:    ~~[System Prompt Testing AI Application](#)~~ (not yet available)
+*   :x:    ~~[Colored Light Bulb AI Application](#)~~ (not yet available)
 </details>
 
 ---
