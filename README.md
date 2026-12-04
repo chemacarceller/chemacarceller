@@ -109,6 +109,8 @@
 *   :x:    ~~[AI-WEB Translator AI Voice Translator Application](#)~~ (not yet available)
 *   :x:    ~~[AI-WEB Character Animation AI Application](#)~~ (not yet available)
 *   [AI-WEB Audio Analyzer AI Transcription Application](https://github.com/chemacarceller/AIWEB-Audio-Analyzer-AI-Transcription-Application)
+*   :x:    ~~[AI-WEB PDF Analyzer AI Application](#)~~ (not yet available)
+*   :x:    ~~[AI-WEB Image Analyzer AI Application](#)~~ (not yet available)
 *   :x:    ~~[AI-WEB Rubric AI Application](#)~~ (not yet available)
 *   :x:    ~~[AI-WEB Rubric Editor Application](#)~~ (not yet available)
 *   :x:    ~~[AI-WEB Roll Play Editor Application](#)~~ (not yet available)
