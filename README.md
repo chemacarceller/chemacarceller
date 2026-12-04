@@ -110,8 +110,8 @@
 *   :x:    ~~[AI-WEB Character Animation AI Application](#)~~ (not yet available)
 *   [AI-WEB Audio Analyzer AI Transcription Application](https://github.com/chemacarceller/AIWEB-Audio-Analyzer-AI-Transcription-Application)
 *   :x:    ~~[AI-WEB My Rubric AI Generator Application](#)~~ (not yet available)
-*   :x:    ~~[AI-WEB System Prompt Editor Application](#)~~ (not yet available)
-*   :x:    ~~[AI-WEB System Prompt Testing AI Application](#)~~ (not yet available)
+*   :x:    ~~[AI-WEB Roll Play Editor Application](#)~~ (not yet available)
+*   :x:    ~~[AI-WEB Roll Play AI Application](#)~~ (not yet available)
 *   :x:    ~~[AI-WEB Colored Light Bulb AI Application](#)~~ (not yet available)
 </details>
 
