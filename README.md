@@ -69,6 +69,7 @@
 
 <b>🛠️ PYTHON UTILITIES</b>
 *   [Python QuickFolderSynchro](https://github.com/chemacarceller/Python-QuickFolderSynchro)
+*   [Python WhisperX Transcription][(https://github.com/chemacarceller/Python-Whisperx-Transcription)]
 
 <b>🧪 PYTHON CODE TESTING</b>
 *   [Python asyncTest](https://github.com/chemacarceller/Python-async-Test)
