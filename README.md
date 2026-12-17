@@ -96,6 +96,7 @@
 *   [Javascript Client CharacterAnimations API Utility Class](https://github.com/chemacarceller/Javascript-Client-Character-Animations-API-Utility-Class-ES-Module)
 *   [Javascript Client Intelligence Agent API Utility Class](https://github.com/chemacarceller/Javascript-Client-Intelligence-Agent-API-Utility-Class-ES-Module)
 *   [Javascript Server Intelligence Agent API Utility Class](https://github.com/chemacarceller/Javascript-Server-Intelligence-Agent-API-Utility-Class-CommonJS-CJS-Module)
+*   [Javascript Server Audio Scribe API Utility Class](https://github.com/chemacarceller/Javascript-Server-Audio-Scribe-API-Utility-Class-CommonJS-CJS-Module)
 
 
 <br /><b>JAVASCRIPT CLIENT CODE TESTING</b>
