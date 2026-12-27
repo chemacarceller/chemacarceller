@@ -110,7 +110,6 @@
 
 
 <br /><b>AI WEB APPLICATIONS</b>
-*   [AI-WEB Audio Analyzer AI Transcription Application](https://github.com/chemacarceller/AIWEB-Audio-Analyzer-AI-Transcription-Application)
 </details>
 
 ---
