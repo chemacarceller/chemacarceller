@@ -135,7 +135,7 @@
 ---
 
 ---
-<details>
+
 <br /><br />
 
 <p align="center">
