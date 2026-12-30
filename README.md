@@ -84,7 +84,7 @@
 
 ---
 <details>
-<summary><b>⚡ NODE.JS-EXPRESS.JS (EJS) WEB APP + ELECTRON.JS DESKTOP APP + NEXT.JS (REACT) WEB APP [ JAVASCRIPT - TYPESCRIPT ]</b></summary>
+<summary><b>⚡ NODE.JS-EXPRESS.JS (EJS) + ELECTRON.JS + NEXT.JS [ JAVASCRIPT - TYPESCRIPT ]</b></summary>
   
 <br /><b>ELECTRON.JS PROJECTS</b>
 
