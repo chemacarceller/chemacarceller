@@ -100,7 +100,6 @@
 *   [Javascript Server Audio Scribe API Utility Class](https://github.com/chemacarceller/Javascript-Server-Audio-Scribe-API-Utility-Class-CommonJS-CJS-Module)
 *   [Javascript Client Speech API Utility Class](https://github.com/chemacarceller/Javascript-Client-Speech-API-Utility-Class-ES-Module)
 *   [Javascript Client CharacterAnimations API Utility Class](https://github.com/chemacarceller/Javascript-Client-Character-Animations-API-Utility-Class-ES-Module)
-  ---
 *   [Javascript Client Intelligence Agent API Gateway Consumer Class](https://github.com/chemacarceller/Javascript-Client-Intelligence-Agent-API-Gateway-Consumer-Class-ES-Module)
 *   [Javascript Server API Gateway Intelligence Agent Controller Class](https://github.com/chemacarceller/Javascript-Server-API-Gateway-Intelligence-Agent-Controller-Class-CommonJS-CJS-Module)
 
@@ -136,7 +135,7 @@
 
 <div align="center">
   <h2>🛠️ Developer Notes Hub & Technical Knowledge Base 🚀</h2>
-  <sub><b>Documentation Roadmap & Upcoming Articles</b></sub>
+  <h4>Documentation Roadmap & Upcoming Articles</h4>
 </div>
 
 <br>
@@ -145,4 +144,3 @@
 ✖️ <del>C++ Programming Language (incl. Python & GDScript bindings) (not available yet)</del><br>
 ✖️ <del>Godot Video Game Development Environment (briefly compared with Unreal Engine) (not available yet)</del><br>
 ✖️ <del>Godot GDExtension - Own Components Explanation (not available yet)</del>
-
