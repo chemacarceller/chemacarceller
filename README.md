@@ -105,7 +105,7 @@
 <br /><b>NODEJS SERVER MODULES</b>
 
 *   [NodeJS Audio Scribe API Utility Class](https://github.com/chemacarceller/NodeJS-Audio-Scribe-API-Utility-Class-CommonJS-CJS-Module)
-*   [NodeJS API Gateway Intelligence Agent Controller Class](https://github.com/chemacarceller/NodeJS-Intelligence-Agent-API-Gateway-Controller-Class-CommonJS-CJS-Module)
+*   [NodeJS Intelligence Agent API Gateway Controller Class](https://github.com/chemacarceller/NodeJS-Intelligence-Agent-API-Gateway-Controller-Class-CommonJS-CJS-Module)
 *   [NodeJS MogoDB Utility Class - mongoTool](https://github.com/chemacarceller/NodeJS-mongoTool)
   
 <br /><b>JAVASCRIPT CLIENT CODE TESTING</b>
