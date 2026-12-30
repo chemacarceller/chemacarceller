@@ -136,8 +136,6 @@
 
 ---
 
-<br /><br />
-
 <p align="center">
   <b>📖 ****************** &nbsp;&nbsp; Developer Notes Hub (Knowledge base) &nbsp;&nbsp; ****************** 📖</b>
 </p>
