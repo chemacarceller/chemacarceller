@@ -88,7 +88,7 @@
   
 <br /><b>ELECTRON.JS PROJECTS</b>
 
-<br /><b>EXPRESS.JS PROJECTS</b>
+<br /><b>NODEJS EXPRESS PROJECTS</b>
 *   [NodeJS Express Advanced MVC Testing Project](https://github.com/chemacarceller/NodeJS-Express-Advanced-MVC-Testing-Project)
 *   [NodeJS Express Advanced MVC + ReactJS Testing Project](https://github.com/chemacarceller/NodeJS-Express-Advanced-MVC-ReactJS-Testing-Project)
 *   [NodeJS Express Intelligence Agent Testing Project](https://github.com/chemacarceller/NodeJS-Express-Intelligence-Agent-Testing-Project)
@@ -97,17 +97,18 @@
 *   [NextJS Advanced MVC Testing Project](https://github.com/chemacarceller/NextJS-Advanced-MVC-Testing-Project)
 
 <br /><b>JAVASCRIPT CLIENT MODULES</b>
-*   [Javascript Server Audio Scribe API Utility Class](https://github.com/chemacarceller/Javascript-Server-Audio-Scribe-API-Utility-Class-CommonJS-CJS-Module)
+
 *   [Javascript Client Speech API Utility Class](https://github.com/chemacarceller/Javascript-Client-Speech-API-Utility-Class-ES-Module)
 *   [Javascript Client CharacterAnimations API Utility Class](https://github.com/chemacarceller/Javascript-Client-Character-Animations-API-Utility-Class-ES-Module)
 *   [Javascript Client Intelligence Agent API Gateway Consumer Class](https://github.com/chemacarceller/Javascript-Client-Intelligence-Agent-API-Gateway-Consumer-Class-ES-Module)
-*   [Javascript Server API Gateway Intelligence Agent Controller Class](https://github.com/chemacarceller/Javascript-Server-API-Gateway-Intelligence-Agent-Controller-Class-CommonJS-CJS-Module)
 
+<br /><b>NODEJS SERVER MODULES</b>
 
-<br /><b>JAVASCRIPT CLIENT CODE TESTING</b>
-
-<br /><b>JAVASCRIPT NODE.JS MODULES</b>
+*   [NodeJS Audio Scribe API Utility Class](https://github.com/chemacarceller/NodeJS-Audio-Scribe-API-Utility-Class-CommonJS-CJS-Module)
+*   [NodeJS API Gateway Intelligence Agent Controller Class](https://github.com/chemacarceller/NodeJS-Intelligence-Agent-API-Gateway-Controller-Class-CommonJS-CJS-Module)
 *   [NodeJS MogoDB Utility Class - mongoTool](https://github.com/chemacarceller/NodeJS-mongoTool)
+  
+<br /><b>JAVASCRIPT CLIENT CODE TESTING</b>
 
 <b>JAVASCRIPT NODE.JS CODE TESTING</b>
 *   [NodeJS asyncTest](https://github.com/chemacarceller/NodeJS-async-Test)
