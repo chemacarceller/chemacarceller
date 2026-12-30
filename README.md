@@ -134,15 +134,10 @@
 
 ---
 
----
-
 <p align="center">
-  <!-- b>📖 ****************** &nbsp;&nbsp; Developer Notes Hub (Knowledge base) &nbsp;&nbsp; ****************** 📖</b>  -->
-  <br />
-  *   :x:    ~~[Python vs GDScript](#)~~ (not available yet)
-  *   :x:    ~~[C++ Programming Language (incl. Python / GDScript bindings)](#)~~ (not available yet)
-  *   :x:    ~~[Godot Video Game Development Environment briefly compared with Unreal Engine](#)~~ (not available yet)
-  *   :x:    ~~[Godot GDExtension Own Components Explanation](#)~~ (not available yet)
+  <b>Developer Notes Hub - Knowledge base</b><br>
+  ✖️ <del>Python vs GDScript (not available yet)</del><br>
+  ✖️ <del>C++ Programming Language (incl. Python & GDScript bindings) (not available yet)</del><br>
+  ✖️ <del>Godot Video Game Development Environment (briefly compared with Unreal Engine) (not available yet)</del><br>
+  ✖️ <del>Godot GDExtension - Own Components Explanation (not available yet)</del>
 </p>
-
----
