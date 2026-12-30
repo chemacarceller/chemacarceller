@@ -56,7 +56,9 @@
 
 <!-- <b>🧪 C / C++ CODE TESTING</b> -->
 </details>
+
 ---
+
 ---
 <details>
 <summary><b>🐍 PYTHON</b></summary>
@@ -77,7 +79,9 @@
 *   [Python asyncTest](https://github.com/chemacarceller/Python-async-Test)
 *   [Python singleton class](https://github.com/chemacarceller/Python-Singleton-Class)
 </details>
+
 ---
+
 ---
 <details>
 <summary><b>⚡ NODE.JS-EXPRESS.JS (EJS) WEB APP + ELECTRON.JS DESKTOP APP + NEXT.JS (REACT) WEB APP [ JAVASCRIPT - TYPESCRIPT ]</b></summary>
@@ -112,7 +116,9 @@
 
 <br /><b>AI WEB APPLICATIONS</b>
 </details>
+
 ---
+
 ---
 <details>
 <summary><b>🐚 BASH</b></summary>
