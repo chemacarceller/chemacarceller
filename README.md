@@ -139,7 +139,7 @@
 <p align="center">
   <b>📖 ****************** &nbsp;&nbsp; Developer Notes Hub (Knowledge base) &nbsp;&nbsp; ****************** 📖</b>
 </p>
-
+<br />
 *   :x:    ~~[Python vs GDScript](#)~~ (not available yet)
 *   :x:    ~~[C++ Programming Language (incl. Python / GDScript bindings)](#)~~ (not available yet)
 *   :x:    ~~[Godot Video Game Development Environment briefly compared with Unreal Engine](#)~~ (not available yet)
