@@ -131,7 +131,9 @@
 *   [Bash QuickFolderSynchro](https://github.com/chemacarceller/Bash-QuickFolderSynchro)
 *   [Bash NVidia Detector](https://github.com/chemacarceller/Bash-NVidia-Detector)
 </details>
+
 ---
+
 ---
 <details>
 <br /><br />
