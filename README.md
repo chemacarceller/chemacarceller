@@ -137,7 +137,7 @@
 ---
 
 <p align="center">
-  <b>📖 ****************** &nbsp;&nbsp; Developer Notes Hub (Knowledge base) &nbsp;&nbsp; ****************** 📖</b>
+  <!-- b>📖 ****************** &nbsp;&nbsp; Developer Notes Hub (Knowledge base) &nbsp;&nbsp; ****************** 📖</b>  -->
   <br />
   *   :x:    ~~[Python vs GDScript](#)~~ (not available yet)
   *   :x:    ~~[C++ Programming Language (incl. Python / GDScript bindings)](#)~~ (not available yet)
