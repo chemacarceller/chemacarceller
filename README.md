@@ -93,11 +93,12 @@
 *   [NextJS Advanced MVC Testing Project](https://github.com/chemacarceller/NextJS-Advanced-MVC-Testing-Project)
 
 <br /><b>JAVASCRIPT CLIENT MODULES</b>
+*   [Javascript Server Audio Scribe API Utility Class](https://github.com/chemacarceller/Javascript-Server-Audio-Scribe-API-Utility-Class-CommonJS-CJS-Module)
 *   [Javascript Client Speech API Utility Class](https://github.com/chemacarceller/Javascript-Client-Speech-API-Utility-Class-ES-Module)
 *   [Javascript Client CharacterAnimations API Utility Class](https://github.com/chemacarceller/Javascript-Client-Character-Animations-API-Utility-Class-ES-Module)
-*   [Javascript Client Intelligence Agent API Utility Class](https://github.com/chemacarceller/Javascript-Client-Intelligence-Agent-API-Utility-Class-ES-Module)
-*   [Javascript Nodejs API Gateway Intelligence Agent Controller Class](https://github.com/chemacarceller/Javascript-Nodejs-API-Gateway-Intelligence-Agent-Controller-Class-CommonJS-CJS-Module)
-*   [Javascript Server Audio Scribe API Utility Class](https://github.com/chemacarceller/Javascript-Server-Audio-Scribe-API-Utility-Class-CommonJS-CJS-Module)
+* 
+*   [Javascript Client Intelligence Agent API Gateway Consumer Class](https://github.com/chemacarceller/Javascript-Client-Intelligence-Agent-API-Gateway-Consumer-Class-ES-Module)
+*   [Javascript Server API Gateway Intelligence Agent Controller Class](https://github.com/chemacarceller/Javascript-Server-API-Gateway-Intelligence-Agent-Controller-Class-CommonJS-CJS-Module)
 
 
 <br /><b>JAVASCRIPT CLIENT CODE TESTING</b>
