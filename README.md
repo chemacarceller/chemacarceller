@@ -133,6 +133,7 @@
 </details>
 ---
 ---
+<details>
 <br /><br />
 
 <p align="center">
@@ -143,4 +144,4 @@
 *   :x:    ~~[C++ Programming Language (incl. Python / GDScript bindings)](#)~~ (not available yet)
 *   :x:    ~~[Godot Video Game Development Environment briefly compared with Unreal Engine](#)~~ (not available yet)
 *   :x:    ~~[Godot GDExtension Own Components Explanation](#)~~ (not available yet)
-
+</details>
