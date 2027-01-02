@@ -113,8 +113,10 @@
 <b>JAVASCRIPT NODE.JS CODE TESTING</b>
 *   [NodeJS asyncTest](https://github.com/chemacarceller/NodeJS-async-Test)
 
-
 <br /><b>AI WEB APPLICATIONS</b>
+*   [Web Speech AI Chat Voice-enabled Hands-free Application](https://github.com/chemacarceller/AI-WEB-Speech-AI-Voice-Chat-Application)
+*   [Web Translator AI Voice-enabled Hands-free Application](https://github.com/chemacarceller/AI-WEB-Translator-AI-Voice-Translator-Application)
+*   [Web Audio Analyzer AI Multilanguage Application](https://github.com/chemacarceller/AI-WEB-Audio-Analyzer-AI-Transcription-Application)
 </details>
 
 ---
